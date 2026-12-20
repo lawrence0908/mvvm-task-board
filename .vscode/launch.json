@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug App (Debug build)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "TaskBoard.App: build Debug",
+      "program": "${workspaceFolder}/src/TaskBoard.App/bin/vscode/Debug/net10.0-windows10.0.19041.0/TaskBoard.App.exe",
+      "cwd": "${workspaceFolder}/src/TaskBoard.App/bin/vscode/Debug/net10.0-windows10.0.19041.0",
+      "stopAtEntry": false,
+      "console": "internalConsole"
+    },
+    {
+      "name": "Launch App (Release build)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "TaskBoard.App: build Release",
+      "program": "${workspaceFolder}/src/TaskBoard.App/bin/vscode/Release/net10.0-windows10.0.19041.0/TaskBoard.App.exe",
+      "cwd": "${workspaceFolder}/src/TaskBoard.App/bin/vscode/Release/net10.0-windows10.0.19041.0",
+      "stopAtEntry": false,
+      "console": "internalConsole",
+      "justMyCode": true
+    }
+  ]
+}

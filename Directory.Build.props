@@ -1,0 +1,30 @@
+<Project>
+
+  <!--
+    Each project exists twice: <name>.vscode.csproj and <name>.vs2026.csproj.
+    The variant is read from the project file name and gives each one its own
+    bin and obj folders, so the two editors never overwrite each other's output.
+  -->
+  <PropertyGroup Condition="$(MSBuildProjectName.EndsWith('.vscode'))">
+    <Variant>vscode</Variant>
+  </PropertyGroup>
+  <PropertyGroup Condition="$(MSBuildProjectName.EndsWith('.vs2026'))">
+    <Variant>vs2026</Variant>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Variant)' != ''">
+    <!-- The assembly and namespace names must not contain the variant suffix. -->
+    <AssemblyName>$(MSBuildProjectName.Replace('.$(Variant)', ''))</AssemblyName>
+    <RootNamespace>$(AssemblyName)</RootNamespace>
+    <BaseOutputPath>bin\$(Variant)\</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj\$(Variant)\</BaseIntermediateOutputPath>
+    <!-- Keep one variant's generated files out of the other variant's build. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);bin/**;obj/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

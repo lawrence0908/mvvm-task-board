@@ -1,0 +1,25 @@
+{
+  "folders": [
+    { "name": "mvvm-task-board", "path": "." }
+  ],
+  "settings": {
+    "dotnet.defaultSolution": "TaskBoard.vscode.sln",
+    "files.exclude": {
+      "**/bin": true,
+      "**/obj": true,
+      "**/*.vs2026.sln": true,
+      "**/*.vs2026.csproj": true
+    },
+    "search.exclude": {
+      "**/*.vs2026.sln": true,
+      "**/*.vs2026.csproj": true
+    },
+    "editor.formatOnSave": true
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-dotnettools.csdevkit",
+      "ms-dotnettools.csharp"
+    ]
+  }
+}
