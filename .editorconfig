@@ -1,0 +1,6 @@
+# Top-most EditorConfig file: stop looking in parent folders.
+root = true
+
+[*]
+# Windows-only project: save every file with CRLF line endings.
+end_of_line = crlf
